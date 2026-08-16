@@ -1,0 +1,15 @@
+2026-08-16T14:13:09+08:00
+Running ./build/4_优化设计/benchmark/2_optional_ref_test/optional_ref_benchmark
+Run on (12 X 2611.21 MHz CPU s)
+CPU Caches:
+  L1 Data 48 KiB (x6)
+  L1 Instruction 32 KiB (x6)
+  L2 Unified 1280 KiB (x6)
+  L3 Unified 12288 KiB (x1)
+Load Average: 0.77, 1.34, 0.85
+----------------------------------------------------------------------------------
+Benchmark                                        Time             CPU   Iterations
+----------------------------------------------------------------------------------
+BM_raw_read                                  0.738 ms        0.742 ms          513
+BM_wrapper_read                              0.810 ms        0.810 ms          496
+BM_wrapper_read_invalid/1000000/2000000      0.448 ms        0.448 ms         1048

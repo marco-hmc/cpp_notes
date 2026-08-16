@@ -1,0 +1,24 @@
+2026-08-16T14:07:45+08:00
+Running build/4_优化设计/benchmark/8_bitmap_test/bitmap_benchmark
+Run on (12 X 2611.21 MHz CPU s)
+CPU Caches:
+  L1 Data 48 KiB (x6)
+  L1 Instruction 32 KiB (x6)
+  L2 Unified 1280 KiB (x6)
+  L3 Unified 12288 KiB (x1)
+Load Average: 2.69, 1.52, 0.67
+---------------------------------------------------------------------
+Benchmark                           Time             CPU   Iterations
+---------------------------------------------------------------------
+BM_set_unique/1000000             155 ms          169 ms            4
+BM_set_unique/10000000           2357 ms         2572 ms            1
+BM_bitmap2_unique/1000000        1.43 ms         1.56 ms          307
+BM_bitmap2_unique/10000000       8.16 ms         8.90 ms           40
+BM_bitmap2_unique/25000000       20.7 ms         22.6 ms           17
+BM_set_once/1000000               188 ms          205 ms            2
+BM_set_once/10000000             2627 ms         2866 ms            1
+BM_bitmap2_once/1000000          8.56 ms         9.22 ms           47
+BM_bitmap2_once/10000000          107 ms          107 ms            4
+BM_bitmap2_once/25000000          405 ms          405 ms            1
+BM_set_query                      542 ms          574 ms            1
+BM_bitmap_query                  15.9 ms         16.8 ms           24

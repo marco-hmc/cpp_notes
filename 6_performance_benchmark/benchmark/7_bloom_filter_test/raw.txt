@@ -1,0 +1,20 @@
+2026-08-16T14:14:59+08:00
+Running ./build/4_优化设计/benchmark/7_bloom_filter_test/bloom_filter_benchmark
+Run on (12 X 2611.21 MHz CPU s)
+CPU Caches:
+  L1 Data 48 KiB (x6)
+  L1 Instruction 32 KiB (x6)
+  L2 Unified 1280 KiB (x6)
+  L3 Unified 12288 KiB (x1)
+Load Average: 0.47, 1.08, 0.81
+------------------------------------------------------------------------
+Benchmark                              Time             CPU   Iterations
+------------------------------------------------------------------------
+BM_set_intersect/100000             34.3 ms         37.1 ms           11
+BM_set_intersect/1000000             799 ms          866 ms            1
+BM_bloom_intersect/100000/8         5.69 ms         6.16 ms           57 FP=1.116k bits_elem=8 mem_MB=0.0953674
+BM_bloom_intersect/100000/12        5.39 ms         5.84 ms           70 FP=137 bits_elem=12 mem_MB=0.143051
+BM_bloom_intersect/100000/16        6.66 ms         7.22 ms           74 FP=41 bits_elem=16 mem_MB=0.190735
+BM_bloom_intersect/1000000/8        63.2 ms         67.7 ms            6 FP=11.074k bits_elem=8 mem_MB=0.953674
+BM_bloom_intersect/1000000/12       63.0 ms         68.3 ms            6 FP=1.678k bits_elem=12 mem_MB=1.43051
+BM_bloom_intersect/1000000/16       65.9 ms         71.4 ms            5 FP=344 bits_elem=16 mem_MB=1.90735

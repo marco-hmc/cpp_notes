@@ -1,0 +1,12 @@
+# 构建产物
+build/
+cmake-build-*/
+
+# 临时文件与实验报告（不入库）
+tmp/
+
+# 编译产物
+*.o
+*.obj
+*.out
+a.out

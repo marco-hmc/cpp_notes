@@ -1,0 +1,11 @@
+{
+  "paths": [
+    "/home/marco/0_noteWork/3_project/3_cppProject/sudokuSolver/app/src/"
+  ],
+  "checks": ["modernize-use-nullptr", "modernize-use-override"],
+  "apply": true,
+  "build_path": "",
+  "exts": [".c", ".cpp", ".cc", ".cxx"],
+  "jobs": 1,
+  "extra_cflags": []
+}

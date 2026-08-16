@@ -1,0 +1,20 @@
+2026-08-16T14:08:42+08:00
+Running build/4_优化设计/benchmark/12_trie_test/trie_benchmark
+Run on (12 X 2611.21 MHz CPU s)
+CPU Caches:
+  L1 Data 48 KiB (x6)
+  L1 Instruction 32 KiB (x6)
+  L2 Unified 1280 KiB (x6)
+  L3 Unified 12288 KiB (x1)
+Load Average: 1.73, 1.46, 0.71
+-------------------------------------------------------------------
+Benchmark                         Time             CPU   Iterations
+-------------------------------------------------------------------
+BM_set_dedup/100000/8          5.92 ms         6.18 ms           59
+BM_set_dedup/100000/32         13.6 ms         14.2 ms           25
+BM_set_dedup/1000000/8          178 ms          186 ms            2
+BM_set_dedup/1000000/32         201 ms          210 ms            2
+BM_trie_dedup/100000/8         22.6 ms         23.1 ms           20
+BM_trie_dedup/100000/32         320 ms          320 ms            1
+BM_trie_dedup/1000000/8         429 ms          429 ms            1
+BM_trie_dedup/1000000/32       7524 ms         7798 ms            1

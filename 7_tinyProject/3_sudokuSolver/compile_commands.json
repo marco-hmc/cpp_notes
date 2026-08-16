@@ -1,0 +1,47 @@
+[
+{
+  "directory": "/home/marco/0_noteWork/3_project/3_cppProject/sudokuSolver/build/makefiles-debug/app",
+  "command": "/usr/bin/c++  -I/home/marco/0_noteWork/3_project/3_cppProject/sudokuSolver/lib/sudoku/include -m64 -g -std=c++20 -o CMakeFiles/Executable.dir/src/main.cpp.o -c /home/marco/0_noteWork/3_project/3_cppProject/sudokuSolver/app/src/main.cpp",
+  "file": "/home/marco/0_noteWork/3_project/3_cppProject/sudokuSolver/app/src/main.cpp"
+},
+{
+  "directory": "/home/marco/0_noteWork/3_project/3_cppProject/sudokuSolver/build/makefiles-debug/benchmark",
+  "command": "/usr/bin/c++ -DBENCHMARK_STATIC_DEFINE -isystem /home/marco/.conan2/p/b/bench9855550d11f04/p/include -m64 -g -std=c++20 -o CMakeFiles/benchmark.dir/src/case1_add.cpp.o -c /home/marco/0_noteWork/3_project/3_cppProject/sudokuSolver/benchmark/src/case1_add.cpp",
+  "file": "/home/marco/0_noteWork/3_project/3_cppProject/sudokuSolver/benchmark/src/case1_add.cpp"
+},
+{
+  "directory": "/home/marco/0_noteWork/3_project/3_cppProject/sudokuSolver/build/makefiles-debug/benchmark",
+  "command": "/usr/bin/c++ -DBENCHMARK_STATIC_DEFINE -isystem /home/marco/.conan2/p/b/bench9855550d11f04/p/include -m64 -g -std=c++20 -o CMakeFiles/benchmark.dir/src/case2_sub.cpp.o -c /home/marco/0_noteWork/3_project/3_cppProject/sudokuSolver/benchmark/src/case2_sub.cpp",
+  "file": "/home/marco/0_noteWork/3_project/3_cppProject/sudokuSolver/benchmark/src/case2_sub.cpp"
+},
+{
+  "directory": "/home/marco/0_noteWork/3_project/3_cppProject/sudokuSolver/build/makefiles-debug/benchmark",
+  "command": "/usr/bin/c++ -DBENCHMARK_STATIC_DEFINE -isystem /home/marco/.conan2/p/b/bench9855550d11f04/p/include -m64 -g -std=c++20 -o CMakeFiles/benchmark.dir/src/main.cpp.o -c /home/marco/0_noteWork/3_project/3_cppProject/sudokuSolver/benchmark/src/main.cpp",
+  "file": "/home/marco/0_noteWork/3_project/3_cppProject/sudokuSolver/benchmark/src/main.cpp"
+},
+{
+  "directory": "/home/marco/0_noteWork/3_project/3_cppProject/sudokuSolver/build/makefiles-debug/lib/sudoku",
+  "command": "/usr/bin/c++ -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -Dsudoku_EXPORTS -I/home/marco/0_noteWork/3_project/3_cppProject/sudokuSolver/lib/sudoku/include -isystem /home/marco/.conan2/p/b/spdloced75c49f0d73/p/include -isystem /home/marco/.conan2/p/b/fmt57bb4f3bcdf77/p/include -m64 -g -fPIC -std=c++20 -o CMakeFiles/sudoku.dir/src/neighbor.cpp.o -c /home/marco/0_noteWork/3_project/3_cppProject/sudokuSolver/lib/sudoku/src/neighbor.cpp",
+  "file": "/home/marco/0_noteWork/3_project/3_cppProject/sudokuSolver/lib/sudoku/src/neighbor.cpp"
+},
+{
+  "directory": "/home/marco/0_noteWork/3_project/3_cppProject/sudokuSolver/build/makefiles-debug/lib/sudoku",
+  "command": "/usr/bin/c++ -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -Dsudoku_EXPORTS -I/home/marco/0_noteWork/3_project/3_cppProject/sudokuSolver/lib/sudoku/include -isystem /home/marco/.conan2/p/b/spdloced75c49f0d73/p/include -isystem /home/marco/.conan2/p/b/fmt57bb4f3bcdf77/p/include -m64 -g -fPIC -std=c++20 -o CMakeFiles/sudoku.dir/src/sudoku_basic.cpp.o -c /home/marco/0_noteWork/3_project/3_cppProject/sudokuSolver/lib/sudoku/src/sudoku_basic.cpp",
+  "file": "/home/marco/0_noteWork/3_project/3_cppProject/sudokuSolver/lib/sudoku/src/sudoku_basic.cpp"
+},
+{
+  "directory": "/home/marco/0_noteWork/3_project/3_cppProject/sudokuSolver/build/makefiles-debug/lib/sudoku",
+  "command": "/usr/bin/c++ -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -Dsudoku_EXPORTS -I/home/marco/0_noteWork/3_project/3_cppProject/sudokuSolver/lib/sudoku/include -isystem /home/marco/.conan2/p/b/spdloced75c49f0d73/p/include -isystem /home/marco/.conan2/p/b/fmt57bb4f3bcdf77/p/include -m64 -g -fPIC -std=c++20 -o CMakeFiles/sudoku.dir/src/sudoku_dancing_links.cpp.o -c /home/marco/0_noteWork/3_project/3_cppProject/sudokuSolver/lib/sudoku/src/sudoku_dancing_links.cpp",
+  "file": "/home/marco/0_noteWork/3_project/3_cppProject/sudokuSolver/lib/sudoku/src/sudoku_dancing_links.cpp"
+},
+{
+  "directory": "/home/marco/0_noteWork/3_project/3_cppProject/sudokuSolver/build/makefiles-debug/lib/sudoku",
+  "command": "/usr/bin/c++ -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -Dsudoku_EXPORTS -I/home/marco/0_noteWork/3_project/3_cppProject/sudokuSolver/lib/sudoku/include -isystem /home/marco/.conan2/p/b/spdloced75c49f0d73/p/include -isystem /home/marco/.conan2/p/b/fmt57bb4f3bcdf77/p/include -m64 -g -fPIC -std=c++20 -o CMakeFiles/sudoku.dir/src/sudoku_min_arity.cpp.o -c /home/marco/0_noteWork/3_project/3_cppProject/sudokuSolver/lib/sudoku/src/sudoku_min_arity.cpp",
+  "file": "/home/marco/0_noteWork/3_project/3_cppProject/sudokuSolver/lib/sudoku/src/sudoku_min_arity.cpp"
+},
+{
+  "directory": "/home/marco/0_noteWork/3_project/3_cppProject/sudokuSolver/build/makefiles-debug/lib/sudoku",
+  "command": "/usr/bin/c++ -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -Dsudoku_EXPORTS -I/home/marco/0_noteWork/3_project/3_cppProject/sudokuSolver/lib/sudoku/include -isystem /home/marco/.conan2/p/b/spdloced75c49f0d73/p/include -isystem /home/marco/.conan2/p/b/fmt57bb4f3bcdf77/p/include -m64 -g -fPIC -std=c++20 -o CMakeFiles/sudoku.dir/src/sudoku_min_arity_cache.cpp.o -c /home/marco/0_noteWork/3_project/3_cppProject/sudokuSolver/lib/sudoku/src/sudoku_min_arity_cache.cpp",
+  "file": "/home/marco/0_noteWork/3_project/3_cppProject/sudokuSolver/lib/sudoku/src/sudoku_min_arity_cache.cpp"
+}
+]

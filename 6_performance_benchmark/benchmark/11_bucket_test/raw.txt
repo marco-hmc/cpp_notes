@@ -1,0 +1,18 @@
+2026-08-16T14:08:36+08:00
+Running build/4_优化设计/benchmark/11_bucket_test/bucket_benchmark
+Run on (12 X 2611.21 MHz CPU s)
+CPU Caches:
+  L1 Data 48 KiB (x6)
+  L1 Instruction 32 KiB (x6)
+  L2 Unified 1280 KiB (x6)
+  L3 Unified 12288 KiB (x1)
+Load Average: 1.78, 1.45, 0.70
+------------------------------------------------------------------
+Benchmark                        Time             CPU   Iterations
+------------------------------------------------------------------
+BM_memory/1000000             32.8 ms         32.8 ms           11
+BM_memory/10000000             921 ms          921 ms            1
+BM_bucketed/1000000/4         46.5 ms         46.5 ms            7
+BM_bucketed/1000000/16        44.6 ms         44.6 ms           10
+BM_bucketed/10000000/4        1123 ms         1172 ms            1
+BM_bucketed/10000000/16        621 ms          648 ms            1

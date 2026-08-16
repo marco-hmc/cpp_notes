@@ -1,0 +1,24 @@
+2026-08-16T14:06:46+08:00
+Running build/4_优化设计/benchmark/0_soa_aos_test/soa_aos_benchmark
+Run on (12 X 2611.21 MHz CPU s)
+CPU Caches:
+  L1 Data 48 KiB (x6)
+  L1 Instruction 32 KiB (x6)
+  L2 Unified 1280 KiB (x6)
+  L3 Unified 12288 KiB (x1)
+Load Average: 1.96, 1.10, 0.49
+------------------------------------------------------------
+Benchmark                  Time             CPU   Iterations
+------------------------------------------------------------
+BM_aos_st/262144       0.295 ms        0.322 ms         1000
+BM_aos_st/1048576       2.27 ms         2.48 ms          165
+BM_aos_st/4194304       9.00 ms         9.80 ms           39
+BM_aos_mt/262144        1.18 ms         1.14 ms          524
+BM_aos_mt/1048576       2.69 ms         1.66 ms          323
+BM_aos_mt/4194304       9.20 ms         1.93 ms          199
+BM_soa_st/262144       0.486 ms        0.514 ms          838
+BM_soa_st/1048576       2.95 ms         3.13 ms          206
+BM_soa_st/4194304       8.43 ms         8.92 ms           53
+BM_soa_mt/262144        1.11 ms         1.04 ms          343
+BM_soa_mt/1048576       2.23 ms         1.65 ms          280
+BM_soa_mt/4194304       7.82 ms         1.99 ms          153

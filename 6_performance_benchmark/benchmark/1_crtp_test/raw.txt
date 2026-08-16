@@ -1,0 +1,28 @@
+2026-08-16T14:06:59+08:00
+Running build/4_优化设计/benchmark/1_crtp_test/crtp_benchmark
+Run on (12 X 2611.21 MHz CPU s)
+CPU Caches:
+  L1 Data 48 KiB (x6)
+  L1 Instruction 32 KiB (x6)
+  L2 Unified 1280 KiB (x6)
+  L3 Unified 12288 KiB (x1)
+Load Average: 3.72, 1.51, 0.63
+-------------------------------------------------------------------
+Benchmark                         Time             CPU   Iterations
+-------------------------------------------------------------------
+BM_direct/100000              0.445 ms        0.459 ms          982
+BM_direct/1000000              2.75 ms         2.83 ms          107
+BM_direct/10000000             29.0 ms         29.9 ms           13
+BM_virtual/100000             0.293 ms        0.302 ms         1000
+BM_virtual/1000000             3.30 ms         3.41 ms          132
+BM_virtual/10000000            34.9 ms         36.0 ms           10
+BM_crtp_single/100000         0.067 ms        0.068 ms         5580
+BM_crtp_single/1000000        0.740 ms        0.763 ms          628
+BM_crtp_single/10000000        9.72 ms         10.0 ms           46
+BM_crtp_variant/100000        0.322 ms        0.332 ms         1000
+BM_crtp_variant/1000000        4.95 ms         4.99 ms           69
+BM_crtp_variant/10000000       37.1 ms         37.1 ms           11
+BM_op_virtual/1000000          9.43 ms         10.1 ms           38
+BM_op_virtual/10000000         76.7 ms         83.6 ms            4
+BM_op_crtp/1000000            0.241 ms        0.258 ms         1729
+BM_op_crtp/10000000            4.33 ms         4.73 ms          102

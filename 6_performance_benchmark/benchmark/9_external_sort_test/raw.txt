@@ -1,0 +1,18 @@
+2026-08-16T14:08:02+08:00
+Running build/4_优化设计/benchmark/9_external_sort_test/external_sort_benchmark
+Run on (12 X 2611.21 MHz CPU s)
+CPU Caches:
+  L1 Data 48 KiB (x6)
+  L1 Instruction 32 KiB (x6)
+  L2 Unified 1280 KiB (x6)
+  L3 Unified 12288 KiB (x1)
+Load Average: 2.29, 1.50, 0.69
+-----------------------------------------------------------------
+Benchmark                       Time             CPU   Iterations
+-----------------------------------------------------------------
+BM_sort_full/1000000         77.3 ms         81.8 ms            5
+BM_sort_full/10000000         849 ms          898 ms            1
+BM_chunked/1000000/4         90.4 ms         90.4 ms            5
+BM_chunked/1000000/16         108 ms          108 ms            4
+BM_chunked/10000000/4        1129 ms         1129 ms            1
+BM_chunked/10000000/16       1041 ms         1080 ms            1

@@ -1,0 +1,24 @@
+2026-08-16T14:07:14+08:00
+Running build/4_优化设计/benchmark/3_cow_test/cow_benchmark
+Run on (12 X 2611.21 MHz CPU s)
+CPU Caches:
+  L1 Data 48 KiB (x6)
+  L1 Instruction 32 KiB (x6)
+  L2 Unified 1280 KiB (x6)
+  L3 Unified 12288 KiB (x1)
+Load Average: 3.27, 1.52, 0.65
+--------------------------------------------------------------------------
+Benchmark                                Time             CPU   Iterations
+--------------------------------------------------------------------------
+BM_deepcopy_read/16/1000             0.037 ms        0.040 ms        12363
+BM_deepcopy_read/1024/1000           0.264 ms        0.264 ms         1565
+BM_deepcopy_read/1048576/1000          771 ms          771 ms            1
+BM_cow_read/16/1000                  0.003 ms        0.003 ms       180107
+BM_cow_read/1024/1000                0.003 ms        0.003 ms       100000
+BM_cow_read/1048576/1000             0.004 ms        0.004 ms       118121
+BM_deepcopy_modify/16/1000           0.073 ms        0.079 ms         6718
+BM_deepcopy_modify/1024/1000         0.063 ms        0.069 ms         6041
+BM_deepcopy_modify/1048576/1000       1158 ms         1263 ms            1
+BM_cow_modify/16/1000                0.077 ms        0.084 ms         4883
+BM_cow_modify/1024/1000              0.107 ms        0.116 ms         4409
+BM_cow_modify/1048576/1000            1076 ms         1155 ms            1

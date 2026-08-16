@@ -1,0 +1,26 @@
+2026-08-16T14:08:07+08:00
+Running build/4_优化设计/benchmark/10_topk_test/topk_benchmark
+Run on (12 X 2611.21 MHz CPU s)
+CPU Caches:
+  L1 Data 48 KiB (x6)
+  L1 Instruction 32 KiB (x6)
+  L2 Unified 1280 KiB (x6)
+  L3 Unified 12288 KiB (x1)
+Load Average: 2.18, 1.50, 0.69
+--------------------------------------------------------------------
+Benchmark                          Time             CPU   Iterations
+--------------------------------------------------------------------
+BM_full_sort/10                  879 ms          914 ms            1
+BM_full_sort/1000                840 ms          874 ms            1
+BM_partial_sort/10              21.9 ms         22.7 ms           17
+BM_partial_sort/1000            23.5 ms         24.4 ms           19
+BM_nth_element/10                104 ms          105 ms            5
+BM_nth_element/1000             87.1 ms         87.1 ms            5
+BM_local_elimination/10         4.40 ms         4.40 ms           87
+BM_local_elimination/1000       7.38 ms         7.38 ms           62
+BM_min_heap/10                  7.72 ms         8.22 ms           56
+BM_min_heap/1000                7.60 ms         8.29 ms           49
+BM_freq_sort/1000000            13.7 ms         14.9 ms           31
+BM_freq_sort/10000000            202 ms          221 ms            2
+BM_freq_heap/1000000            1.16 ms         1.27 ms          341
+BM_freq_heap/10000000           48.8 ms         50.1 ms            8

@@ -1,0 +1,22 @@
+2026-08-16T14:07:22+08:00
+Running build/4_优化设计/benchmark/4_late_eval_test/late_eval_benchmark
+Run on (12 X 2611.21 MHz CPU s)
+CPU Caches:
+  L1 Data 48 KiB (x6)
+  L1 Instruction 32 KiB (x6)
+  L2 Unified 1280 KiB (x6)
+  L3 Unified 12288 KiB (x1)
+Load Average: 3.17, 1.52, 0.65
+-----------------------------------------------------------------
+Benchmark                       Time             CPU   Iterations
+-----------------------------------------------------------------
+BM_eager/10000              0.003 ms        0.003 ms       100000
+BM_eager/100000             0.031 ms        0.031 ms        13509
+BM_eager/1000000            0.499 ms        0.499 ms          753
+BM_lazy_full/10000          0.029 ms        0.029 ms        18478
+BM_lazy_full/100000         0.471 ms        0.496 ms          923
+BM_lazy_full/1000000         5.40 ms         5.76 ms           80
+BM_eager_all                0.036 ms        0.039 ms        10000
+BM_lazy_partial/1000        0.002 ms        0.002 ms       188681
+BM_lazy_partial/10000       0.028 ms        0.029 ms        16759
+BM_lazy_partial/100000      0.372 ms        0.397 ms         1322

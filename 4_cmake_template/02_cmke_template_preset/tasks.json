@@ -1,0 +1,126 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "cmake_configure_windows_ninja",
+            "type": "shell",
+            "command": "powershell",
+            "args": [
+                "-NoProfile",
+                "-ExecutionPolicy",
+                "Bypass",
+                "-Command",
+                "$vswhere = Join-Path ${env:ProgramFiles(x86)} 'Microsoft Visual Studio\\Installer\\vswhere.exe'; $vsPath = & $vswhere -latest -products * -requires Microsoft.Component.MSBuild -property installationPath; if (-not $vsPath) { throw 'Visual Studio not found.' }; $cmd = 'call \"' + $vsPath + '\\Common7\\Tools\\VsDevCmd.bat\" -arch=x64 -host_arch=x64 && cmake.exe --preset windows-ninja'; $p = Start-Process -FilePath cmd.exe -ArgumentList '/c', $cmd -NoNewWindow -Wait -PassThru; exit $p.ExitCode"
+            ],
+            "isBackground": false,
+            "group": "build"
+        },
+        {
+            "label": "conan_install_debug_local",
+            "type": "shell",
+            "command": "conan.exe",
+            "args": [
+                "install",
+                ".",
+                "--build=missing",
+                "-s",
+                "build_type=Debug",
+                "-nr",
+                "-of=build/windows-ninja",
+                "-c",
+                "tools.cmake.cmaketoolchain:generator=Ninja",
+                "-c",
+                "tools.cmake.cmaketoolchain:user_presets=",
+                "-c",
+                "tools.build:compiler_executables={'c':'clang-cl.exe','cpp':'clang-cl.exe'}"
+            ],
+            "isBackground": false,
+            "group": "build"
+        },
+        {
+            "label": "cmake_configure_windows_ninja_fixed",
+            "type": "shell",
+            "command": "cmake",
+            "args": [
+                "--preset",
+                "windows-ninja"
+            ],
+            "isBackground": false,
+            "group": "build"
+        },
+        {
+            "label": "reconfigure_windows_ninja_clean",
+            "type": "shell",
+            "command": "powershell",
+            "args": [
+                "-NoProfile",
+                "-Command",
+                "if (Test-Path 'build/windows-ninja') { Remove-Item 'build/windows-ninja' -Recurse -Force }; cmake --preset windows-ninja"
+            ],
+            "isBackground": false,
+            "group": "build"
+        },
+        {
+            "label": "delete_windows_ninja_dir",
+            "type": "shell",
+            "command": "cmd",
+            "args": [
+                "/C",
+                "if exist build\\windows-ninja rmdir /s /q build\\windows-ninja"
+            ],
+            "isBackground": false,
+            "group": "build"
+        },
+        {
+            "label": "configure_windows_ninja_clean2",
+            "type": "shell",
+            "command": "cmake",
+            "args": [
+                "--preset",
+                "windows-ninja"
+            ],
+            "isBackground": false,
+            "group": "build"
+        },
+        {
+            "label": "list_cmake_presets",
+            "type": "shell",
+            "command": "cmake",
+            "args": [
+                "--list-presets"
+            ],
+            "isBackground": false,
+            "group": "build"
+        },
+        {
+            "label": "configure_windows_ninja_manual",
+            "type": "shell",
+            "command": "cmake",
+            "args": [
+                "-S",
+                ".",
+                "-B",
+                "build/windows-ninja/build/Debug",
+                "-G",
+                "Ninja",
+                "-DCMAKE_BUILD_TYPE=Debug",
+                "-DCMAKE_POLICY_DEFAULT_CMP0091=NEW",
+                "-DCMAKE_TOOLCHAIN_FILE=build/windows-ninja/build/Debug/generators/conan_toolchain.cmake",
+                "-DCMAKE_PREFIX_PATH=build/windows-ninja/build/Debug/generators",
+                "-DCMAKE_CXX_STANDARD=20"
+            ],
+            "isBackground": false,
+            "group": "build"
+        },
+        {
+            "label": "check_ninja",
+            "type": "shell",
+            "command": "where",
+            "args": [
+                "ninja"
+            ],
+            "isBackground": false,
+            "group": "build"
+        }
+    ]
+}

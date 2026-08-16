@@ -1,0 +1,24 @@
+2026-08-16T14:07:28+08:00
+Running build/4_优化设计/benchmark/5_sso_test/sso_benchmark
+Run on (12 X 2611.21 MHz CPU s)
+CPU Caches:
+  L1 Data 48 KiB (x6)
+  L1 Instruction 32 KiB (x6)
+  L2 Unified 1280 KiB (x6)
+  L3 Unified 12288 KiB (x1)
+Load Average: 2.99, 1.52, 0.66
+----------------------------------------------------------------------
+Benchmark                            Time             CPU   Iterations
+----------------------------------------------------------------------
+BM_sso_construct/5                1.11 ms         1.18 ms          365
+BM_sso_construct/15               5.57 ms         5.94 ms           73
+BM_sso_construct/100              11.1 ms         11.9 ms           39
+BM_sso_copy/5                    0.792 ms        0.833 ms          562
+BM_sso_copy/15                    5.94 ms         5.94 ms           71
+BM_sso_copy/100                   11.8 ms         11.8 ms           42
+BM_std_string_construct/5        0.404 ms        0.404 ms         1156
+BM_std_string_construct/15       0.437 ms        0.437 ms         1083
+BM_std_string_construct/100       10.3 ms         10.5 ms           43
+BM_std_string_copy/5             0.394 ms        0.409 ms          954
+BM_std_string_copy/15            0.387 ms        0.403 ms         1157
+BM_std_string_copy/100            10.4 ms         10.8 ms           39

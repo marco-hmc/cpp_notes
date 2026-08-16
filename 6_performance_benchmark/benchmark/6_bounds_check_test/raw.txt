@@ -1,0 +1,15 @@
+2026-08-16T14:07:36+08:00
+Running build/4_优化设计/benchmark/6_bounds_check_test/bounds_check_benchmark
+Run on (12 X 2611.21 MHz CPU s)
+CPU Caches:
+  L1 Data 48 KiB (x6)
+  L1 Instruction 32 KiB (x6)
+  L2 Unified 1280 KiB (x6)
+  L3 Unified 12288 KiB (x1)
+Load Average: 2.83, 1.53, 0.67
+----------------------------------------------------------------
+Benchmark                      Time             CPU   Iterations
+----------------------------------------------------------------
+BM_raw_read                  121 ms          126 ms            4
+BM_checked_read_hit         96.2 ms        100.0 ms            4
+BM_checked_read_mixed       53.4 ms         55.5 ms            9
